@@ -67,3 +67,7 @@ The battery rings use simple drawn icons. To use pictures, put PNGs in an `art` 
 
 The protocol notes lean on [qzed/hpctl](https://github.com/qzed/hpctl) (formerly `pbpctrl`,
 Apache-2.0 / MIT), an open-source Linux client, alongside static reading of the Android app.
+
+## License
+
+[MIT](LICENSE)
